@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Submitted Data</title>
+    <link rel="stylesheet" href="output.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<style>
+    .gradient-bg {
+        background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    }
+
+    .icon-bg {
+        background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    }
+
+    .form-container {
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+            border-radius: 20px;
+            overflow: hidden;
+        }
+</style>
+
+<body class="h-screen gradient-bg flex items-center justify-center">
+
+    <div class="bg-white  w-[300]  rounded-2xl shadow-2xl md:w-[400px] ">
+        <h1 class="text-2xl icon-bg rounded-2xl font-bold text-gray-800 text-center p-8 mb-6">
+            Submitted Information
+        </h1>
+
+        <div class="grid grid-cols-[150px_1fr] gap-y-4 px-8">
+            <span class="font-semibold underline text-indigo-600">Name:</span>
+            <span>{{name}}</span>
+
+            <span class="font-semibold underline text-indigo-600">Father Name:</span>
+            <span>{{father}}</span>
+
+            <span class="font-semibold underline text-indigo-600">Phone:</span>
+            <span>{{phone}}</span>
+
+            <span class="font-semibold underline text-indigo-600">Email:</span>
+            <span>{{email}}</span>
+        </div>
+
+
+        <div class="mt-6 text-center p-4">
+            <a href="/" class="px-6 py-2 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg shadow-md transition">
+                Go Back
+            </a>
+        </div>
+    </div>
+
+</body>
+
+</html>
