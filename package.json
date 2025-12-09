@@ -1,4 +1,10 @@
 {
+  "name": "submit-btn-nodejs",
+  "version": "1.0.0",
+  "main": "form.js",
+  "scripts": {
+    "start": "node form.js"
+  },
   "dependencies": {
     "@tailwindcss/cli": "^4.1.17",
     "tailwindcss": "^4.1.17"
